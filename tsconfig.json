@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/analyze/page.js", "app/trends/page.js", "app/admin/page.js"  ],
   "exclude": ["node_modules"]
 }
